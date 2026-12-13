@@ -13,7 +13,7 @@ even to those unfamiliar with the underlying technology stack.
 ![AWS](https://img.shields.io/badge/infra-AWS-92c3cf?labelColor=384c50&style=flat-square)
 ![Terraform](https://img.shields.io/badge/infra-Terraform-92c3cf?labelColor=384c50&style=flat-square)
 ![MySQL](https://img.shields.io/badge/db-MySQL-92c3cf?labelColor=384c50&style=flat-square)
-[![LinkedIn](https://img.shields.io/badge/connect-LinkedIn-92c3cf?labelColor=384c50&style=flat-square)](https://www.linkedin.com/in/YOUR-PROFILE/)
+[![LinkedIn](https://img.shields.io/badge/connect-LinkedIn-92c3cf?labelColor=384c50&style=flat-square)](https://www.linkedin.com/in/david-h-a473b4127/)
 ![Open to Work](https://img.shields.io/badge/status-Open%20to%20Work-92c3cf?labelColor=384c50&style=flat-square)
 
 ---
@@ -39,7 +39,7 @@ even to those unfamiliar with the underlying technology stack.
 
 ---
 
-### » [Resume Website](YOUR-RESUME-WEBSITE-URL)
+### » [Resume Website](https://github.com/davidthomashess/resume)
 
 A responsive résumé website featuring dynamic orientation adjustments
 and intuitive navigation.
